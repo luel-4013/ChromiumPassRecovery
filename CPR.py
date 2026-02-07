@@ -3,7 +3,7 @@ import win32crypt
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
 # CHANGE THIS PATH TO YOUR USER DATA FOLDER PATH
-USER_DATA = r"D:\\Before-format\\take me to edge\\Edge\\User Data"
+USER_DATA = r"E:\\folder-path\\other_folder\\Edge\\User Data"
 
 LOGIN_DB = os.path.join(USER_DATA, "Default", "Login Data")
 LOCAL_STATE = os.path.join(USER_DATA, "Local State")
